@@ -1,46 +1,24 @@
 [
   {
-    "company": "Bosch",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaFMxbG10QmdodDlENC1sNFRpVnlIRU9mWnVLS3dFUUl2MXpHYV9va01raC1YWEw0Wm9CSy1ydnFZRzc4cGQtV0VqZ1dlZXNYcHFaVlp4cmFZRHEwZjduM3g3YmVxUzJpWnU4WThzT0xOSWJaeDQ5WXlFVGtyZUVFdmRZQl9SZUc0V1YxTGJRNUJ6QlF4dXEyWHBFd1piS0Q0YWtRTjdUdXhmbmZ0eWU5WlZESTk3eWtGRVR2UmZZbFpJNlRESkVxSHhtc3Z2V0c3dUc4ekliR3RuUUIzS3fSAd4BQVVfeXFMT2hTMWxtdEJnaHQ5RDQtbDRUaVZ5SEVPZlp1S0t3RVFJdjF6R2Ffb2tNa2gtWFhMNFpvQkstcnZxWUc3OHBkLVdFamdXZWVzWHBxWlZaeHJhWURxMGY3bjN4N2JlcVMyaVp1OFk4c09MTkliWng0OVl5RVRrcmVFRXZkWUJfUmVHNFdWMUxiUTVCekJReHVxMlhwRXdaYktENGFrUU43VHV4Zm5mdHllOVpWREk5N3lrRkVUdlJmWWxaSTZUREpFcUh4bXN2dldHN3VHOHpJYkd0blFCM0t3?oc=5\">Toyota, Bosch, BIAL, Qualcomm show interest in Bengaluru tree parks</a> - This indicates Bosch's ongoing investment in sustainability and innovation, which may correlate with their interest in enhancing developer productivity through modern tooling.</li></ul>",
-    "insight_html": "<p>The news about Bosch's interest in sustainable initiatives suggests a potential shift towards modernization and efficiency in their operations, which aligns with the goals of platform and DevEx teams. Engaging with Bosch's engineering leadership, such as the VP Engineering or Head of Platform, could reveal their current challenges and openness to adopting Port.io's agentic SDLC platform to streamline their development processes.</p><p>Given their focus on innovation, this could be an opportune moment to position Port.io as a solution that enhances engineering productivity and supports their digital transformation efforts.</p>",
-    "priority_score": 75,
+    "company": "Goldman Sachs (GS)",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5pejVHXzRDT2ZnRzBWMWhvY0kzY2xmT0h4WUQzbFJYY2lZamU3M3NRaHRmd0RXWTdrUkloUWVMZVpGaDlBSGFsN1RHRmRteFV0UTV6NEZGOWZyNFZLSll2OGk3ckxtRjRPYVFpT3hBMHNMX3IwbXc?oc=5\">Goldman Sachs Backs Nvidia's Business but Warns Its Stock May Lag AI Peers</a> - This highlights Goldman Sachs' focus on AI, indicating potential investments in technology that could enhance their internal developer platforms and engineering productivity.</li></ul>",
+    "insight_html": "<p>The recent backing of Nvidia indicates Goldman Sachs is prioritizing AI initiatives, which may lead to increased demand for tools that enhance developer productivity and streamline workflows. Engaging with the VP of Engineering or Head of Platform now could align Port.io's offerings with their strategic goals in AI and digital transformation.</p><p>Given the urgency to adopt advanced technologies, a timely outreach could position Port as a critical partner in their engineering initiatives.</p>",
+    "priority_score": 80,
     "urgency": "medium",
     "signal_type": "ai_initiative",
-    "why_now": "Bosch's interest in sustainability and innovation indicates a strategic pivot that could drive the need for improved developer tools and processes, making now a critical time to engage with their leadership.",
-    "recommended_action": "Reach out to Bosch's engineering leadership to discuss how Port.io can support their modernization and efficiency goals.",
-    "talking_point": "With Bosch's recent focus on innovation and sustainability, Port.io could be the key to enhancing your engineering productivity and streamlining your development processes."
-  },
-  {
-    "company": "Take-Two Interactive (TTWO)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFBEU2dwZHctclM1VUYwUkxpek9XYXdXUVhvdXhFdmhvbGpBbHVOY0YwRHVMREc2akZFTWFIRjB4bmR2ZEdDa1FjNzVWYUxqcU0wZFVkQ3VtcnoyMzRGck8zeVlteWpfdUMtSE1KbEZHTG8xZzRZOTMzdVJfNXBPajJyUFo4RGw1TExZcE12VGpubTFJZElUWTNmSkowSk9MdjJkS1VFQnJiTnNoX0FPenhzTDF2cUVv?oc=5\">Take-Two Interactive CFO sells $322,988 in common stock</a> - This insider selling may indicate a lack of confidence in the company's near-term performance, which could affect budget allocations for new tools like Port.io.</li></ul>",
-    "insight_html": "<p>The recent insider selling by Take-Two's CFO could signal potential budget constraints or shifts in priorities, making it crucial for Port sellers to emphasize the cost-effectiveness and productivity enhancements of our agentic SDLC platform. Engaging with the VP Engineering or Head of Platform now could help position Port as a solution that aligns with their evolving needs amidst potential financial caution.</p>",
-    "priority_score": 75,
-    "urgency": "medium",
-    "signal_type": "budget_risk",
-    "why_now": "With insider selling potentially indicating budget constraints, now is a critical time to position Port.io as a necessary investment for improving engineering productivity and internal tooling.",
-    "recommended_action": "Reach out to the VP Engineering to discuss how Port.io can enhance their development processes and provide a strong ROI.",
-    "talking_point": "Given the recent insider selling, it might be a good time to explore how Port.io can help optimize your engineering workflows and drive cost savings."
-  },
-  {
-    "company": "Scotiabank (BNS)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOQzNuTXN0bElpX2ZwMWZHSDJaWVFXcDBqRnFUeVJTeEVtemwwSHpGQl9CN0daWGZLWnp1ZUl6QUFFM2JaOWZtX0FFR092eTB0eklpeWhUcVFRMXdMR3VLVUVjcXotdE5ELWlzYjRscC1yemh6WE1vUXFlcWRwQ0RwZXlDOTJBT1dIc3o3cHZMZktTWEdTZXFFWlF6T1FndG9Cd2N6cTA1MTJSZzhZZVdFQjdVQ3JiTTg?oc=5\">Scotiabank stock: Q4 profit rises 26% in FY2026 results</a> - This significant profit increase may indicate a stronger budget for technology investments, including developer platforms and internal tooling.</li></ul>",
-    "insight_html": "<p>Scotiabank's recent 26% profit increase suggests a potential for increased investment in technology and internal tools, which could include platforms like Port.io. Engaging with key stakeholders such as the VP of Engineering or Head of Platform could be timely, as they may be looking to enhance engineering productivity and streamline workflows.</p><p>With a favorable financial outlook, the urgency to adopt solutions that improve developer experience and operational efficiency may be heightened, presenting a strong opportunity for Port's agentic SDLC platform.</p>",
-    "priority_score": 75,
-    "urgency": "medium",
-    "signal_type": "budget_risk",
-    "why_now": "The recent profit increase positions Scotiabank to allocate more resources towards technology enhancements, making this an opportune moment to propose Port.io's solutions.",
-    "recommended_action": "Schedule a meeting with the VP of Engineering to discuss how Port.io can support their digital transformation goals.",
-    "talking_point": "Given Scotiabank's recent profit surge, now is the perfect time to explore how Port.io can enhance your engineering productivity and streamline your development processes."
+    "why_now": "Goldman Sachs is actively investing in AI, which suggests they are looking for tools that can enhance their engineering capabilities and productivity.",
+    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can support their AI initiatives and improve developer experience.",
+    "talking_point": "With Goldman Sachs prioritizing AI, Port.io can help streamline your development processes and enhance productivity."
   },
   {
     "company": "JPMorganChase (JPM)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHAxaE1rM1RfNWJHWEs0RlRtblZvSDAzOFgzUjJWWXBpUkVzN2hjRkk3TGhEUnFnNG5QZlJzZWY0dzFFLXdjQ0JUeGMtWkQ2VTUtYlRlVWRyRzZublMzd3JyOTZKVXZSck5sdjN0NDV2Y2pDSW16UjhpTjdzVnV3TFI1OHZZVFFLSC1zMWJPSnNCc2VobEJqZThYSklMa0RnNDk5ZjMtcXo4UlhxNjlIU094SlV6VkU1b0g2dk9wLWMtaGZG?oc=5\">JPMorgan Chase Signals Leadership Continuity With Finance Succession Plan</a> - This indicates stability in leadership, which can affect strategic initiatives and investments in internal tooling and developer platforms.</li></ul>",
-    "insight_html": "<p>The recent announcement of leadership continuity at JPMorgan Chase suggests that the current engineering and technology strategies will likely remain intact, which could present an opportunity for Port.io to align its solutions with ongoing initiatives. Engaging with key personas such as the VP Engineering or Head of Platform could be crucial as they may be looking to enhance their developer experience and internal tooling.</p><p>Given the stability in leadership, it\u2019s an opportune time to position Port.io as a partner in their ongoing digital transformation efforts, especially as they may be looking to optimize engineering productivity and streamline workflows.</p>",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOSkpVZG5zNER5cUtVRE92bEtFVW1oZVVHRTZpYnM3b0xMa3RDRlZQRFV0bWptU0hUbXNYVFRmcHRKUkxwQnlORVRGYy0yS1lzN05YWnpvVkJocFZaQVVRalRBNTIwLVVobTdpSkVUTndFVWRORHZ5WDZPVXdGVHIxLTRVWGpmUEFaZk1kNWdrbWF0LWoxWDFpcTdsdnltV2c0MGZNU0NCRTVMZy10N3gzRW9BTmt6MjRyNnfSAb8BQVVfeXFMUGNyOG9hNmI3UXR4NzZ4RlBaeC15aEZVRkpQY3pyOVdUQzFnLUlTWWlqUkl5TWhIaTRUNW5kMWQ0THhjUzdLUjBQb2tybE84MW9EVTBrNFVUdC1BdWVXZzZkSjR5TnlUaWZDZE1aN29OVnBBenNWNzRxLTlEWnBVTlZwX3E0bm1KTEdoTV9OTHNkNl9STkFjdGhLMXJpb0dJTXVGQ3I2MkFQQ09IeWtGOXBFanFzbm9GSmRXRUNBZmM?oc=5\">JPMorgan Chase (JPM) Names Bregje De Best As Next CFO</a> - The appointment of a new CFO could signal shifts in financial strategy and budget allocations, potentially impacting internal tooling investments.</li></ul>",
+    "insight_html": "<p>The recent appointment of Bregje De Best as CFO may indicate a forthcoming reevaluation of JPMorgan Chase's financial strategies, including potential investments in technology and internal developer tools. This is a critical moment for engaging with key stakeholders like the VP of Engineering or Head of Platform, as they may be looking to enhance engineering productivity and streamline workflows.</p><p>With a new CFO, there may be an increased urgency to adopt solutions that improve operational efficiency, making it an opportune time to position Port.io's agentic SDLC platform as a strategic asset for their development teams.</p>",
     "priority_score": 75,
     "urgency": "medium",
     "signal_type": "leadership_change",
-    "why_now": "With leadership stability, JPMorgan Chase may be more receptive to exploring new solutions that enhance engineering productivity and internal processes, making this a timely opportunity for Port.io.",
-    "recommended_action": "Reach out to the VP Engineering to discuss how Port.io can support their ongoing initiatives in developer experience and workflow automation.",
-    "talking_point": "Given JPMorgan's focus on leadership continuity, now is a great time to explore how Port.io can enhance your engineering productivity and streamline your internal developer processes."
+    "why_now": "The leadership change at the CFO level often leads to shifts in budget priorities and strategic focus, which can create opportunities for new technology investments.",
+    "recommended_action": "Reach out to the VP of Engineering or Head of Platform to discuss how Port.io can support their upcoming initiatives in engineering productivity.",
+    "talking_point": "With the recent appointment of a new CFO, now is the perfect time for JPMorgan Chase to explore innovative solutions that enhance developer productivity and streamline their software development lifecycle."
   }
 ]
