@@ -1,24 +1,46 @@
 [
   {
-    "company": "Goldman Sachs (GS)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5pejVHXzRDT2ZnRzBWMWhvY0kzY2xmT0h4WUQzbFJYY2lZamU3M3NRaHRmd0RXWTdrUkloUWVMZVpGaDlBSGFsN1RHRmRteFV0UTV6NEZGOWZyNFZLSll2OGk3ckxtRjRPYVFpT3hBMHNMX3IwbXc?oc=5\">Goldman Sachs Backs Nvidia's Business but Warns Its Stock May Lag AI Peers</a> - This highlights Goldman Sachs' focus on AI, indicating potential investments in technology that could enhance their internal developer platforms and engineering productivity.</li></ul>",
-    "insight_html": "<p>The recent backing of Nvidia indicates Goldman Sachs is prioritizing AI initiatives, which may lead to increased demand for tools that enhance developer productivity and streamline workflows. Engaging with the VP of Engineering or Head of Platform now could align Port.io's offerings with their strategic goals in AI and digital transformation.</p><p>Given the urgency to adopt advanced technologies, a timely outreach could position Port as a critical partner in their engineering initiatives.</p>",
+    "company": "Liberty Mutual",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3FQRm42ZjEwMmN4M2p3VTRuTmt4aXNzYkdTSDhjRVdVNkFLQW9EakdHYkVkcmw2VDVRVHpZamkxd240VTRsbnk4aGlxQWI2N0swQkxxMHpzUlRQOU9JdDJWcFFqVEhnay1oRENtRlpKVWVGQ3ZpcXpBT0trbXlCYXM2c3Q2bjd3c1BOZFRxZGZscGFrS2FNQXBySm9va0U?oc=5\">Liberty Mutual investigates data breach involving third-party vendor</a> - This incident may prompt Liberty Mutual to enhance its internal tooling and security measures, creating an opportunity for Port.io's platform to streamline their software development lifecycle and improve engineering productivity.</li></ul>",
+    "insight_html": "<p>The investigation into a data breach involving a third-party vendor at Liberty Mutual highlights potential vulnerabilities in their current systems, which may accelerate their need for improved internal tooling and security protocols. This situation presents a timely opportunity for Port.io to engage with key stakeholders such as the VP of Engineering or the CTO, who may be looking to invest in solutions that enhance security and streamline development processes.</p><p>Given the urgency of addressing security concerns, reaching out to discuss how Port.io can support their digital transformation and enhance developer experience could be beneficial.</p>",
+    "priority_score": 85,
+    "urgency": "high",
+    "signal_type": "compliance_urgency",
+    "why_now": "The data breach investigation creates an immediate need for Liberty Mutual to reassess and strengthen their internal tooling and security measures, making it a critical time for Port.io to position its solutions.",
+    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can help enhance their security and development processes in light of the recent breach.",
+    "talking_point": "Given the recent data breach investigation, now is the perfect time for Liberty Mutual to consider solutions that can enhance their security and streamline their software development lifecycle."
+  },
+  {
+    "company": "Bosch",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGJXRzVPQXVHSE43T2lBbjRWNGdVNlpwSGRaZVIwMDVORzNVX0IwWmVlM18tc3NxY2M0dFdBMm1SNTRUNVVFNlpwc2d3QWh1MC1FMmdnT0FLMUpNdk9xQjNuMVpQc1huSWF3Xzc4UGpUeVl2MzhGeXhGcXREcTR3ZWctT0V5eWFacDF6QW5aeHVxZXRqUWszQzB1QTY4UUpaR0liTV92MHdWVy1kbzdyVHZRbG9HckdFa3ZiTm1NczJkX04yLTR6VzRuU3BtNDFMcm5sMU1zTzDSAd4BQVVfeXFMTjJkSnV1bmY1aURLS3F4TjA5c09vME4tUnQ1QTl0WHBYcWdndndvV0ZJRk5nSElCWmI1TVlzN1EtWkt2ZTV2SkpIY09mczY2UTdsdUFETUd2QWwwQW5YMWR3V2Q1Q0hGRlkzYUh4b3RLVkduM29Fem51SzdkbVRhZHllQ0xidmZSQlRFa29MRWZQTHRCcTlSdW9IMDJZelJnaGxHU0xIcU5la3pHcU5odHJWUktaTjFfUW9yRHJlODh4ek5QWDBwQUh6TlhpYXdCM3NTMXFGR1k1cXlJSVV3\">Demand moderation, cost inflation weigh on Bosch's near-term growth outlook</a> - This indicates potential budget constraints, making the need for efficient internal tooling and developer platforms more critical.</li></ul>",
+    "insight_html": "<p>The news about Bosch's near-term growth outlook suggests that they may be facing budget constraints due to demand moderation and cost inflation. This could increase the urgency for Bosch's engineering leadership, particularly the VP of Engineering and Head of Platform, to seek solutions that enhance developer productivity and optimize costs, such as Port.io's agentic SDLC platform.</p><p>Given these pressures, now is an opportune time to position Port.io as a means to streamline workflows and improve engineering standards, potentially accelerating the decision-making process for procurement.</p>",
+    "priority_score": 75,
+    "urgency": "medium",
+    "signal_type": "budget_risk",
+    "why_now": "Bosch's financial outlook may prompt them to prioritize investments that demonstrate clear ROI, such as developer productivity tools.",
+    "recommended_action": "Reach out to Bosch's engineering leadership to discuss how Port.io can help mitigate budget pressures through enhanced efficiency.",
+    "talking_point": "With Bosch facing potential budget constraints, our platform can help streamline your development processes and maximize productivity."
+  },
+  {
+    "company": "Scotiabank (BNS)",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1Fhb3RZdkprcFU3OC11WEJPQkppYnJlOXFQWVp0cVlrMDI0SDI0S2lKX3Bsbjc2OU9pb3ZXQjd4RzZWa0hkUF9tQkhzMDdSel9iNi1wZjM3blFzNlVrN3c1QlRJdmNJNmU3UlB5SUdGbzV1ckl5aHEtSWljRDJURTFGVzhWOWdUUEdRMDNoMkpOZXR4MlZmc1pkUnJib3NpVGZqUmloZXJLSDBSaFgwN3dJRDlyRURyb01mU3R1TQ?oc=5\">Scotiabank completes MapleMark acquisition</a> - This acquisition may indicate Scotiabank's commitment to enhancing its technology and internal tooling, which could create an opportunity for Port.io's SDLC platform.</li></ul>",
+    "insight_html": "<p>The recent acquisition of MapleMark by Scotiabank suggests a strategic move towards improving their technology stack and internal processes, which aligns with the value proposition of Port.io's agentic SDLC platform. This could signal an increased urgency for the VP of Engineering or Head of Platform to invest in tools that enhance developer productivity and streamline workflows.</p><p>Given the competitive landscape and the need for efficient engineering practices, now is an opportune time to engage with Scotiabank to discuss how Port.io can support their digital transformation initiatives.</p>",
     "priority_score": 80,
     "urgency": "medium",
-    "signal_type": "ai_initiative",
-    "why_now": "Goldman Sachs is actively investing in AI, which suggests they are looking for tools that can enhance their engineering capabilities and productivity.",
-    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can support their AI initiatives and improve developer experience.",
-    "talking_point": "With Goldman Sachs prioritizing AI, Port.io can help streamline your development processes and enhance productivity."
+    "signal_type": "m_and_a",
+    "why_now": "The acquisition indicates Scotiabank's focus on technology enhancements, making it a critical time to position Port.io as a solution for their internal developer needs.",
+    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can integrate with their new technology initiatives post-acquisition.",
+    "talking_point": "With Scotiabank's recent acquisition of MapleMark, now is the perfect time to explore how Port.io can enhance your developer productivity and streamline your engineering workflows."
   },
   {
     "company": "JPMorganChase (JPM)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOSkpVZG5zNER5cUtVRE92bEtFVW1oZVVHRTZpYnM3b0xMa3RDRlZQRFV0bWptU0hUbXNYVFRmcHRKUkxwQnlORVRGYy0yS1lzN05YWnpvVkJocFZaQVVRalRBNTIwLVVobTdpSkVUTndFVWRORHZ5WDZPVXdGVHIxLTRVWGpmUEFaZk1kNWdrbWF0LWoxWDFpcTdsdnltV2c0MGZNU0NCRTVMZy10N3gzRW9BTmt6MjRyNnfSAb8BQVVfeXFMUGNyOG9hNmI3UXR4NzZ4RlBaeC15aEZVRkpQY3pyOVdUQzFnLUlTWWlqUkl5TWhIaTRUNW5kMWQ0THhjUzdLUjBQb2tybE84MW9EVTBrNFVUdC1BdWVXZzZkSjR5TnlUaWZDZE1aN29OVnBBenNWNzRxLTlEWnBVTlZwX3E0bm1KTEdoTV9OTHNkNl9STkFjdGhLMXJpb0dJTXVGQ3I2MkFQQ09IeWtGOXBFanFzbm9GSmRXRUNBZmM?oc=5\">JPMorgan Chase (JPM) Names Bregje De Best As Next CFO</a> - The appointment of a new CFO could signal shifts in financial strategy and budget allocations, potentially impacting internal tooling investments.</li></ul>",
-    "insight_html": "<p>The recent appointment of Bregje De Best as CFO may indicate a forthcoming reevaluation of JPMorgan Chase's financial strategies, including potential investments in technology and internal developer tools. This is a critical moment for engaging with key stakeholders like the VP of Engineering or Head of Platform, as they may be looking to enhance engineering productivity and streamline workflows.</p><p>With a new CFO, there may be an increased urgency to adopt solutions that improve operational efficiency, making it an opportune time to position Port.io's agentic SDLC platform as a strategic asset for their development teams.</p>",
-    "priority_score": 75,
-    "urgency": "medium",
-    "signal_type": "leadership_change",
-    "why_now": "The leadership change at the CFO level often leads to shifts in budget priorities and strategic focus, which can create opportunities for new technology investments.",
-    "recommended_action": "Reach out to the VP of Engineering or Head of Platform to discuss how Port.io can support their upcoming initiatives in engineering productivity.",
-    "talking_point": "With the recent appointment of a new CFO, now is the perfect time for JPMorgan Chase to explore innovative solutions that enhance developer productivity and streamline their software development lifecycle."
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb250MmVfR1k0V2loVjkzN3RWNm1lUGx6UmJaUGtLZ1dCdjVhd1Rya3ZndkxTMmV3OHM2dGJLR245MGxJNVE4YlkzNERlV3VfM21pZUM1T21BcEI1YndvZzJEZXIydkVQazFaWUhUYkp2cXFad1gzVk9LTm0zY2pDY1BCTUpCbkxPaDZlMXA0OXpTa0dUVHNPMGdodWd5ZldPQ1Jta0NzNDI5OG9yeWhLWkk2bjBxZW1PeWMtNW9PU0FLUEZzc2djRmlrTUM2Y0ZLLUNnYmtVQUY?oc=5\">JPMorgan Chase (JPM) CEO Jamie Dimon Warns of More Outages as Companies Update Systems to Prevent AI Cyberattacks</a> - This highlights the urgency for JPM to modernize their internal systems, which could create an opportunity for Port.io's platform to enhance their engineering productivity and security.</li></ul>",
+    "insight_html": "<p>Jamie Dimon's warning about potential outages due to system updates for AI cyberattack prevention indicates that JPMorgan Chase is likely prioritizing digital transformation and security enhancements. This creates a strong opportunity for Port.io to position its agentic SDLC platform as a solution to streamline their development processes and improve operational resilience. Engaging with key stakeholders such as the VP of Engineering or Head of Platform could be critical in addressing their immediate needs.</p>",
+    "priority_score": 85,
+    "urgency": "high",
+    "signal_type": "ai_initiative",
+    "why_now": "With the increasing focus on preventing cyberattacks, JPMorgan Chase is likely to accelerate their technology upgrades, making it a prime time for Port.io to step in with solutions that enhance developer efficiency and security.",
+    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can help streamline their development processes amidst these system updates.",
+    "talking_point": "Given the recent warnings about system outages, Port.io can help JPMorgan Chase enhance their development workflows and security measures."
   }
 ]
