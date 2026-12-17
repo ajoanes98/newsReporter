@@ -1,46 +1,79 @@
 [
   {
+    "company": "Codelco",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ25VcHpOUmQ0bU1mM3dhU2IyNF9qVXktY1pjcVJGOHYxaXc2UUltRGxrTFJFMlRCd1VmS1NkbjNBQk45UmpBVVNpaDE1RTdlMU5IeDRqQ0ZqX2swalhaRGpMWUJGRERtVWtQdTB0VGt6Rml0V2U0RkFoaVhxa1FfOS1kbw?oc=5\">Codelco rules out closing Chuquicamata copper complex</a> - This decision indicates a commitment to ongoing operations, which may lead to increased investment in internal tooling and developer productivity solutions.</li></ul>",
+    "insight_html": "<p>Codelco's decision to keep the Chuquicamata complex operational suggests they are likely to invest in enhancing their operational efficiency and productivity. This creates a timely opportunity for Port.io to engage with key stakeholders like the VP of Engineering or Head of Platform, who may be looking for solutions to streamline their software development lifecycle.</p><p>With ongoing operations, the urgency to modernize their internal developer tools and workflows may increase, making it essential to position Port.io's agentic SDLC platform as a strategic enabler for their engineering teams.</p>",
+    "priority_score": 75,
+    "urgency": "medium",
+    "signal_type": "m_and_a",
+    "why_now": "Codelco's commitment to maintaining operations at Chuquicamata signals potential investment in technology, making it an opportune time for Port.io to present solutions that enhance developer productivity and streamline workflows.",
+    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can support their operational efficiency goals.",
+    "talking_point": "Given Codelco's commitment to operational continuity at Chuquicamata, now is the perfect time to explore how Port.io can enhance your engineering productivity."
+  },
+  {
+    "company": "Banorte (GFNORTEO)",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2VYMWFreEt6QmxUb2NPUXBVVks3ZHRZMkVXN0RPWFF1V2N6WWVkQTlGcjZSWnAzMEotZ2ZJS0s0RUVXcGh4UnJQaVJaS3VHVjRmX0hHeWVTcE5OSVJyRFVoZWFxd3BSNFhxWkdjR3dLRU9KMXgyZk5RWlhLb29jN0dDcDQyNmtRaHhBUnpDa2c1aTQ0c3RaZnBQVmc2eG1HYUFV?oc=5\">The Banker recognizes Banorte, led by Carlos Hank Gonzalez, as Bank of the Year in Mexico for its innovation and financial inclusion</a> - This recognition highlights Banorte's commitment to innovation, which may indicate a willingness to invest in advanced developer platforms like Port.io to enhance engineering productivity.</li></ul>",
+    "insight_html": "<p>Banorte's recognition as Bank of the Year for innovation suggests a strategic focus on digital transformation, potentially increasing the urgency for internal tooling solutions that improve developer experience and productivity. Engaging with key stakeholders such as the VP of Engineering or Head of Platform could reveal their current initiatives and budget allocations for technology investments.</p><p>Given this recognition, now is an opportune moment to position Port.io as a solution that aligns with their innovation goals, especially if they are looking to streamline their software development lifecycle.</p>",
+    "priority_score": 75,
+    "urgency": "medium",
+    "signal_type": "innovation_focus",
+    "why_now": "The recognition of Banorte as a leader in innovation suggests they may be more open to investing in tools that enhance their engineering capabilities, making this a timely opportunity for Port.io.",
+    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can support their innovation initiatives.",
+    "talking_point": "With Banorte being recognized for its innovation, now is the perfect time to explore how Port.io can enhance your engineering productivity and support your digital transformation efforts."
+  },
+  {
+    "company": "Liberty Mutual",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWRRQVhUWXJabGVscXVRbkdsTGhyZTJlNl9STV9vdW9HUXRIZjNScGNjYTh4aGxFUllLNnV0Q3pSc0hjRWc3MWpJckFNRXNvNWVFdHVUR2hNbnNBZjRkM3dzT0twcEtkdkp4SUptT2FtVXF2REFDeXYxWlBGbFpvaGtmRGNMR2FHNDhfc2ZLQjZqSXFjSUE2SWVONFlPejFqZjlIMHBfRQ\">Liberty Mutual moving office to Easton from downtown Columbus</a> - This move may indicate a shift in operational strategy, potentially impacting their internal tooling and developer productivity initiatives.</li></ul>",
+    "insight_html": "<p>Liberty Mutual's relocation of their office could signal a restructuring or a focus on enhancing their engineering capabilities, which may lead to increased interest in tools that improve developer productivity and streamline workflows. Engaging with key stakeholders such as the VP of Engineering or Head of Platform now could align Port.io's offerings with their evolving needs.</p><p>Given the potential for operational changes, this is a timely opportunity to position Port.io's agentic SDLC platform as a solution to enhance their internal developer portal and workflow automation.</p>",
+    "priority_score": 70,
+    "urgency": "medium",
+    "signal_type": "leadership_change",
+    "why_now": "The office move suggests potential changes in Liberty Mutual's operational strategy, creating an opportunity for Port.io to align its solutions with their evolving needs for developer productivity tools.",
+    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can support their transition and improve developer workflows.",
+    "talking_point": "With Liberty Mutual's recent office move, now is a great time to explore how Port.io can enhance your internal developer portal and streamline engineering processes."
+  },
+  {
     "company": "Bosch",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemxBY01TWVp3elExMmRQQmlEXzJlQnY5ZUtJa2dRai1TT3RzSmVPMzh0a1F5MW5EV1JUbmljcTNZUUswcjBHV0ZzZk02RDU5SDRZSzkzYm5aaVJoSjRUOG1WTUJFZnJ1ZENxN1Y1UGRCdVJpWk5RcnhoV3pxV0hiUTNYdWdQWVRNVXI5RWZXSUd5MVV3Um12SkVRRlR0Z2hxNzB1X0Jtbi1ZUnR2bDZZdWtNZEl1SU1mXzM0X3BhYlNwdnhBXy1xdHAydjhDenFTeWM1UlpzRUlFbnQwRlhYRVBiQVJfbVk?oc=5\">Bosch Q3 FY27 results schedule out: Check date, time and past earnings performance; shares fall</a> - The upcoming earnings report may indicate shifts in budget allocations, impacting potential investments in developer tools like Port.io.</li></ul>",
-    "insight_html": "<p>The scheduled Q3 earnings report could reveal budgetary constraints or shifts within Bosch, which may affect their willingness to invest in new developer platforms. Engaging with the VP Engineering or Head of Platform now could position Port.io favorably if they are looking to enhance engineering productivity amidst potential budget cuts.</p><p>With the earnings report approaching, it\u2019s crucial to emphasize Port.io\u2019s ability to streamline processes and improve developer experience, making it a timely solution for Bosch\u2019s engineering teams.</p>",
-    "priority_score": 75,
-    "urgency": "medium",
-    "signal_type": "budget_risk",
-    "why_now": "The timing is critical as Bosch prepares for their Q3 earnings report, which could influence their budget and investment decisions in the near term.",
-    "recommended_action": "Reach out to Bosch's engineering leadership to discuss how Port.io can help them optimize their development processes ahead of potential budget changes.",
-    "talking_point": "As Bosch approaches its Q3 earnings report, now is the perfect time to explore how Port.io can enhance your engineering productivity and streamline your development lifecycle."
-  },
-  {
-    "company": "Scotiabank (BNS)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODJua1hIeGVSSFdOMWdpNGFUWVBKLUUwM2p4QUFWa2ExcWVpRkdhc1Baa3FLRU55RGZlelVLUDkwamNhaXNRczcxMGFiLTRPNHh2UzNQbHVnQjVQbTVtVElmSEYwQ1RxWWhNREhUZTl5RjlQNWFodDJucWdsSUZHdkZOQTlOUXVLRmViLTVBMjNtRGxVZGVPNk1XUUN3c1FuRlVRRU5qdmR3OVBxMDVrM3NWQ0Q1YzZEN2VB\">Bank of Nova Scotia (TSX:BNS) Advances Pacific Alliance Financial Initiatives</a> - This article highlights Scotiabank's commitment to advancing financial initiatives, indicating potential investments in technology that could enhance developer productivity and internal tooling.</li></ul>",
-    "insight_html": "<p>Scotiabank's focus on advancing financial initiatives suggests a strategic push towards digital transformation, which may increase the urgency for tools like Port.io that streamline software development processes. Engaging with the VP Engineering or Head of Platform could be crucial as they may be looking for solutions that enhance engineering productivity and align with their modernization efforts.</p><p>Given the current emphasis on financial initiatives, this is an opportune moment to position Port.io as a key enabler of their digital strategy.</p>",
-    "priority_score": 75,
-    "urgency": "medium",
-    "signal_type": "digital_transformation",
-    "why_now": "The emphasis on advancing financial initiatives indicates that Scotiabank is likely to invest in technology solutions that enhance operational efficiency, making this a timely opportunity for Port.io.",
-    "recommended_action": "Reach out to the VP Engineering to discuss how Port.io can support their digital transformation goals.",
-    "talking_point": "With Scotiabank advancing its financial initiatives, now is the perfect time to explore how Port.io can enhance your developer productivity and streamline your internal processes."
-  },
-  {
-    "company": "Goldman Sachs (GS)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGo0TUpMci1lVGZiNmtrOHloWmROUHF1eEVoajRiT09SSjdlY3FpcVplNHlrZWhUaUljcFZhZ0c2ZVdtV1hLcGVJZnFYZ1pIWUFNOHVDaDZzSlI2dE84NVotMVZDYzhacXF4TExGTjg1bmVhcXJvMmEzTlRzd2h0aHRLZWJSNG92amppbndiMUdJdlQ2RFRiZTBnWXJjSU0xNjV5eHpwOXlCRU1wNXFKUzNTcHhEdw?oc=5\">Goldman Sachs Eyes Fewer Junior Bankers: Can AI Fill the Gap?</a> - This indicates a potential shift towards automation and AI in their operations, suggesting a need for enhanced internal tooling and developer productivity solutions like Port.io.</li></ul>",
-    "insight_html": "<p>The focus on reducing junior bankers and increasing reliance on AI at Goldman Sachs signals a strategic shift that could create urgency for internal tooling solutions. This aligns with the interests of the VP Engineering and Head of Platform, who may be looking for ways to enhance developer productivity and streamline workflows.</p><p>As Goldman Sachs navigates this transition, they may prioritize investments in platforms that can support their engineering teams and improve operational efficiencies, making now an opportune time to engage them with Port.io's agentic SDLC platform.</p>",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHJaWEZqUFJySWVaa0RLSlpUQmN4UWljNXZwNFN6RW9jM05QWm1tejhvVExQZlBVZWZ4Ql9MVzUzX0JpSDhJVms2eDh3R0taRmZINjNTcS1hOUlMUmFqeHNwUjlKRVZsdHV5WXdlSk5mUV9MdEdWbmlSYlVSZ0pBdUIzbmlJbWNnX1ZDX3J1Y2VXUTVsTVB6aUNiTzVWY2xB?oc=5\">From Voice to Motion: Bosch and Microsoft expand collaboration to bring AI deeper into the vehicle</a> - This collaboration indicates Bosch's commitment to integrating AI into their products, which may drive demand for improved developer platforms and internal tooling.</li><li><a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdkVwOUtaamtCU0xheVY3UWZ3ZXRYY3hzTjF4Mjl3d3k1TkJxdjE1c3FydHc5dDZ0RkpRZDdaS2p5YnVKaXVDYzdKTklYa3ZjdVJGYjllMUtpbTVkbGcxbGMyTFN3dDF3Y00zNTFqWXFSLWlEMEVSeEkweFVaUjZYWEtJVjlhODBWMkcyMDFFWmZWZEFYUmRXWkRHbE1uR0NaWE45LU5pZjh1U1FicnJJVl96SnhJd1prU010SVZrR3ZYWERlX2ZtRFZadi1mTmpRekNZUHV3MUpUZ1J1cV9xakMxYnQtcW9L?oc=5\">Robert Bosch GmbH And Microsoft Corporation Expand Collaboration To Enhance AI-Powered Cockpit Experience With Hybrid Solution</a> - This initiative highlights Bosch's focus on digital transformation and AI, which could necessitate enhanced internal developer portals and workflow automation.</li></ul>",
+    "insight_html": "<p>The recent expansion of Bosch's collaboration with Microsoft to enhance AI capabilities suggests a strong push towards digital transformation, which aligns with the need for robust internal developer platforms like Port.io. Engaging with Bosch's VP of Engineering or Head of Platform could uncover opportunities to support their AI initiatives with our agentic SDLC platform.</p><p>Given the urgency of their AI projects, now is an opportune time to position Port.io as a solution that can streamline their engineering processes and improve developer productivity.</p>",
     "priority_score": 85,
     "urgency": "high",
     "signal_type": "ai_initiative",
-    "why_now": "Goldman Sachs is actively exploring AI to fill gaps in their workforce, which may lead to increased investment in developer platforms that enhance productivity and automation.",
-    "recommended_action": "Reach out to the VP Engineering to discuss how Port.io can support their AI initiatives and improve developer efficiency.",
-    "talking_point": "With Goldman Sachs shifting towards AI to enhance operations, Port.io can provide the internal tooling needed to support this transformation."
+    "why_now": "Bosch's focus on AI and digital transformation creates a pressing need for improved developer tools, making this an ideal time to engage with decision-makers.",
+    "recommended_action": "Reach out to Bosch's engineering leadership to discuss how Port.io can support their AI initiatives and enhance developer productivity.",
+    "talking_point": "With Bosch's recent push into AI, Port.io can help streamline your development processes and enhance productivity across your engineering teams."
+  },
+  {
+    "company": "Mibanco",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGdzWlBjTmNWazBkZEpIYTFfbEtkTW93QzBoMnoxSVhXaGZJZ29Ed19VbTVlc1JYdnhiSjJfXzdENlZVQm9Bc0JTeGFaQ0hyWjRBeFFmcV9EZ2tobjI2MndlWFg3SWYydDJKV3RsckZqaE9INXdiUVNwTW4zZVItUUZpbUlZWUtjZ0tEcl9sWS1zZ3MzZUpv?oc=5\">Yape to Replace Retail Lending System With Temenos Cloud Platform</a> - This shift to a cloud platform indicates a potential focus on digital transformation and modernization, which could open opportunities for enhancing engineering productivity through Port.io's solutions.</li></ul>",
+    "insight_html": "<p>Mibanco's transition to the Temenos Cloud Platform signals a strategic move towards digital transformation, which may increase the urgency for tools that enhance developer experience and streamline workflows. Engaging with the VP Engineering or Head of Platform could reveal their needs for internal tooling that supports this transition.</p><p>Positioning Port.io as a solution that can facilitate this modernization and improve engineering standards will be crucial in the coming months as they adapt to their new platform.</p>",
+    "priority_score": 75,
+    "urgency": "medium",
+    "signal_type": "digital_transformation",
+    "why_now": "Mibanco's current focus on cloud modernization presents a timely opportunity for Port.io to align its offerings with their strategic initiatives, enhancing the likelihood of a deal in the near term.",
+    "recommended_action": "Reach out to the VP Engineering to discuss how Port.io can support their transition to the cloud and improve developer productivity.",
+    "talking_point": "With Mibanco's recent move to a cloud platform, now is the perfect time to explore how Port.io can streamline your development processes and enhance engineering standards."
+  },
+  {
+    "company": "Goldman Sachs (GS)",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3VmcjBVZ1l0VkZKeHpnZHZHMzhJTVRQc2ZrQjltS3BJdHFCdjgyLTNyZk5vM3l4cmxJR1BleGVyM1huWFFxZ2xOQjZteUhPY0xrb3ZfVkdHVnZpM1NhSVQ2dmI1LVQwOEZnSDRFcGZnY3N6TmdZME50UU1mazlKY2tIQTRzX1NFc0ZwZW1SM2RFaEhDRHdPbXJXdy1YSmhZekVha081NUxsUmFWZkotSUtQSFNfODdUQkt4Wkwxa2I1c2dMVFR1OWxBcUdyVnpaUzNJQmtVYnhQUQ?oc=5\">AI spending could keep growing and stocks could still get crushed, Goldman Sachs warns</a> - This article highlights potential budget constraints and a cautious approach to AI investments, which could impact Goldman Sachs' internal tooling and developer productivity initiatives.</li></ul>",
+    "insight_html": "<p>The warning about AI spending suggests that Goldman Sachs may be tightening its budget, which could affect their willingness to invest in new developer platforms like Port.io. Given the potential for reduced spending, it\u2019s crucial to engage with key stakeholders such as the VP of Engineering or Head of Platform to emphasize how Port.io can enhance engineering productivity and streamline workflows, potentially saving costs in the long run.</p><p>With the urgency to optimize existing resources, now is the time to position Port.io as a solution that can drive efficiency and support their digital transformation efforts.</p>",
+    "priority_score": 75,
+    "urgency": "medium",
+    "signal_type": "budget_risk",
+    "why_now": "As Goldman Sachs faces potential budget constraints, they may be more inclined to explore solutions that improve efficiency and reduce costs, making Port.io's offerings particularly relevant.",
+    "recommended_action": "Schedule a meeting with the VP of Engineering to discuss how Port.io can help optimize their development processes amidst budget concerns.",
+    "talking_point": "Given the current budgetary pressures, Port.io could significantly enhance your team's efficiency and reduce operational costs."
   },
   {
     "company": "JPMorganChase (JPM)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXJIbjcxSHQwOF9VdlBCWFRVa2NCRnRIWTh0NEdLSmxidzhKdlMtVUZhX0VtXzZuTXZiaV9YWF9tc2ZyRTZnbU42clZWYWJJRnhuRTloOHBMYm55V2otbjlWVjlxWVBIMmRMdnROZnYtcWlPZ1FRZnBETl8tMXVEVlRUbXpSdVpVTjM3bXM5R3FxbmlEVGF2SldHTW92cXRlQWkwZ1BJbTQ4M05HZVVlNDZVWXFFQ3lsTFdsMjgyMi1ubzhoQlHSAcsBQVVfeXFMUDBUbnc5WU9hSm5fTGtMY2U1TWkyVmlsVEdsNFZSVC1nQ0h1VDVZVTVrY1RGY0VWR1dPUjRXUHNzbjB2QXJnc0VSXzMza2J5MnFIZlhHcTd5YmtWVXN6YTdDV05WT3Vhc2JKVzA3VjhVNHROMk5SWE9lNG9lUWFXcjg3bkc4QTlHUEEtZHhqSll0Q2MxMEMtaFBiNDJuLWM2bkM5RUJqOG1WQXJxc1dyZnN2TmJYa01wUUo3YVlST1Q4czhscWZBME40MzQ?oc=5\">What Does JPMorgan Chase (JPM) Face After Trump Added A Defamation Claim?</a> - This legal issue may prompt JPM to reassess its internal tooling and compliance processes, potentially increasing the urgency for enhanced developer platforms.</li></ul>",
-    "insight_html": "<p>The recent legal challenges faced by JPMorgan Chase could lead to an increased focus on compliance and internal tooling, making the need for an efficient SDLC platform more pressing. Engaging with key personas such as the VP of Engineering or Head of Platform now could align Port.io's offerings with JPM's immediate needs for improved developer productivity and compliance management.</p><p>Given the potential for heightened scrutiny and the need for streamlined processes, this is an opportune moment to position Port.io as a solution that can enhance engineering standards and workflow automation.</p>",
-    "priority_score": 75,
-    "urgency": "medium",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXlPVEZYblgzdncwT0dvRDlya1I0cXFQN05LRWtpZ1lmdVNRblJ1b3dBS2FyaEZtaUxMX0s3ckZxVzF5Q3NNbjhJSnNlTVdIeHg3V19QaFA1LTRZZ1pWa0RLN1Z1WVVJSnN5UWx0ZDZZajVLZEZOSWlXd0ZOWklGazl2ei1hWXIxUER1RzRiNGFaSjhtMVk1UzBzOVdBd09rVXpjWG53?oc=5\">How Cybersecurity Risks At JPMorgan Chase (JPM) Have Changed Its Investment Story</a> - This article highlights the evolving cybersecurity risks at JPM, which may drive the need for enhanced internal tooling and developer platforms like Port.io to improve security and compliance.</li></ul>",
+    "insight_html": "<p>The recent focus on cybersecurity risks at JPMorgan Chase underscores an urgent need for robust internal developer portals and workflow automation tools to enhance security and compliance measures. This presents a strong opportunity for engaging with key stakeholders such as the VP of Engineering and the Head of Platform, who may be looking for solutions to mitigate these risks.</p><p>Given the heightened awareness of cybersecurity, there is a potential urgency for JPM to invest in platforms that can streamline their development processes while ensuring security standards are met, making this an ideal time to position Port.io's agentic SDLC platform.</p>",
+    "priority_score": 85,
+    "urgency": "high",
     "signal_type": "compliance_urgency",
-    "why_now": "The ongoing legal issues may compel JPMorgan Chase to invest in better internal systems to mitigate risks and enhance compliance, creating an opening for Port.io's solutions.",
-    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can help streamline compliance processes and improve developer efficiency.",
-    "talking_point": "With the recent legal challenges, now is the perfect time for JPMorgan Chase to enhance its internal tooling to ensure compliance and boost developer productivity."
+    "why_now": "The increasing cybersecurity risks at JPMorgan Chase create a pressing need for improved internal tooling, making it a critical time to engage with decision-makers about Port.io's solutions.",
+    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can enhance their security posture and streamline development workflows.",
+    "talking_point": "With the recent focus on cybersecurity risks at JPMorgan Chase, now is the perfect time to explore how Port.io can help enhance your development processes while ensuring compliance."
   }
 ]
