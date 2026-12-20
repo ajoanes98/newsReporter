@@ -1,46 +1,13 @@
 [
   {
-    "company": "Bosch",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQRm5QMUVDZjJjM2kwVU5lZmhWZlFpTlc5U0NWRnhhMEZBZEFVaHRDZzVzUWxyaGNrM0pObC1mNGFDeXhYZlB1T3FfUUpwQUQ2TVkxQWRFZ05qQURORGl1cThESmRIR2huMG9FekxKTzRKaF9LUFRHQjFqSGtTR0pWR1hYQlZwZzFFWHJMMnZZZWJOY0w2bUhZMkdIaUdId05XVnlKcXlMakZvVGRJRU93QmptSnRIWnlTSmRCbGRiUl9BVWQ1OVptV0dJVDRXbms?oc=5\">Bosch bonus split and GAIL dividend lead corporate actions</a> - This corporate action may indicate financial stability and potential budget allocation for new tools and platforms.</li></ul>",
-    "insight_html": "<p>The recent news about Bosch's corporate actions, including a bonus split, suggests a potential for increased budget allocation towards new technologies and tools. This could signal an opportunity for the VP of Engineering or Head of Platform to invest in solutions like Port.io to enhance developer productivity and streamline workflows.</p><p>Given the timing, it would be prudent to engage with Bosch's leadership soon to discuss how Port.io can support their engineering initiatives and capitalize on any new budgetary flexibility.</p>",
-    "priority_score": 75,
-    "urgency": "medium",
-    "signal_type": "budget_risk",
-    "why_now": "As Bosch navigates its corporate actions, there may be a shift in budget priorities that could favor investing in developer platforms like Port.io.",
-    "recommended_action": "Reach out to Bosch's engineering leadership to discuss how Port.io can align with their upcoming initiatives and budget allocations.",
-    "talking_point": "With Bosch's recent corporate actions, now is an opportune time to explore how Port.io can enhance your engineering productivity and support your strategic goals."
-  },
-  {
     "company": "Scotiabank (BNS)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN0pVdlJCM0dPMDd5TEtrZ3FvWDBLUDlfTEhzSG5XWGQxX2U4bXNrdXlGRUpwUmJfTG5kdVBTUEhDWXpuYlA3NjRBV1o4MUpGMFNoOFJrdk12dkJncHNIaHlndU9nYTVvdnFvMG9GMTRncWtHNVZHNEVGUlNkeG00RHZPVWZtNk5qZ3ViUVd2WTlNTGdXWGhEV0hvVkU4bTZCRVBOQnlxUDlhaTFpZEdESWNtVmgwX3NNdUJFNWZzcW1INHM2cW01Rm9NNkgyVTMzT0V2bXpSNUs1Und4U3BYSVpBVTRHS20xTS03aVVn?oc=5\">National Bank Financial Issues Pessimistic Forecast for Bank of Nova Scotia (TSE:BNS) Stock Price</a> - This indicates potential budget constraints that could impact Scotiabank's investment in developer platforms and internal tooling.</li></ul>",
-    "insight_html": "<p>The pessimistic forecast from National Bank Financial suggests that Scotiabank may face budget constraints, which could delay or reduce spending on new technologies like Port.io's agentic SDLC platform. Engaging with the VP Engineering or Head of Platform now could help position Port as a solution that enhances efficiency and reduces costs in the long run.</p><p>Given the potential for budget cuts, it's crucial to highlight how Port.io can streamline their development processes and improve engineering productivity, making it a more attractive option even during tighter financial conditions.</p>",
+    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPNGlwOVE4eW8tZ1ZfMkZfTkVZdVk0TGdWWkVfYzhkeVE1R0VDM2lnM1lzeTkycnRnOFc3MTVqQ09PbEtrYU53UTZuWVJrWXhucmR4VDhxV2dFcEo2ZUhNb25PUjNMMTFDSlBFcnJCQ0hsbS1hUjBBZWRHQmVJQTJMVjdILW13ckxXUU9UaURHUi1sdUE?oc=5\">Bank Of Nova Scotia (TSX:BNS) Could Be 14% Undervalued As Funding News Lands</a> - This may indicate Scotiabank's potential for increased investment in technology and internal tooling to enhance operational efficiency.</li></ul>",
+    "insight_html": "<p>The news of Scotiabank being potentially undervalued suggests they might be looking to optimize their operations and invest in technology solutions that can drive efficiency, such as Port.io's agentic SDLC platform. Engaging with the VP Engineering or Head of Platform could be crucial, as they may be under pressure to demonstrate value and improve engineering productivity.</p><p>Given the current market conditions, there may be an urgency to adopt tools that streamline workflows and enhance developer experience, making this an opportune moment to position Port.io as a strategic partner.</p>",
     "priority_score": 75,
     "urgency": "medium",
-    "signal_type": "budget_risk",
-    "why_now": "With Scotiabank facing a pessimistic financial outlook, the urgency to demonstrate cost-saving solutions like Port.io becomes critical for securing a deal in the near term.",
-    "recommended_action": "Reach out to the VP Engineering to discuss how Port.io can help optimize their development processes amidst budget concerns.",
-    "talking_point": "Given the recent financial forecasts, now is the perfect time to explore how Port.io can enhance your engineering productivity while managing costs."
-  },
-  {
-    "company": "Goldman Sachs (GS)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlBEUmJQUFRDV3Z1SEF4aDdDTGJ3bWRIbTZMTjhWUVdDOGVTQXNuUDkyM1E5NlZZaktHN3FwbGJybUZ1dXNSNVB5VDZZcnFrOWd4aF9NcERGSFptSURyVGJtUmhONHBCT3BEeTdFbVU4dnNaN0dxdGFDWUdxaW1va255N2VzMDNoLWZLeldQQWdibGsyd3lr?oc=5\">How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?</a> - This indicates a strong focus on AI initiatives, which could drive the need for enhanced developer platforms and tooling to support AI projects.</li></ul>",
-    "insight_html": "<p>The news about Goldman Sachs leveraging GPU-backed loans for AI growth signals a significant investment in technology and innovation, which can create an urgent need for improved developer productivity tools. This aligns well with the interests of the VP of Engineering and Head of Platform, who are likely to be looking for solutions that enhance their engineering standards and workflow automation.</p><p>Given the focus on AI, there may be increased urgency to streamline development processes, making this an opportune moment to position Port.io's agentic SDLC platform as a solution that can support their initiatives.</p>",
-    "priority_score": 85,
-    "urgency": "high",
-    "signal_type": "ai_initiative",
-    "why_now": "Goldman Sachs' push into AI indicates a transformative phase that requires robust internal tooling, making it a critical time for Port.io to engage with decision-makers.",
-    "recommended_action": "Schedule a meeting with the VP of Engineering to discuss how Port.io can streamline their AI development processes.",
-    "talking_point": "With Goldman Sachs investing heavily in AI, Port.io can help enhance your developer productivity and streamline workflows to support these initiatives."
-  },
-  {
-    "company": "JPMorganChase (JPM)",
-    "news_html": "<ul><li><a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPSDZkWXB4UkhINjVWVHpoT2pPekZiTl9yc0NZS2tlR0VMSjBTMHNXeVAzYmtUa0VqbTNUOFRTSzlVeXJxblV1bWdZOW1ORFowMWlIQ3ItZk81QWJfM05uVlE4SnF2Qlc2LUQ1cVpOa24wY2tWU0FhZy1OUXJCd0N0Q3FMVE1DN1hjaVY3dnNLZXFlcVluV0p5eGdKRmMybWt3OFluUEp3U09TQjR3U2h0SjF4WDBIdGVlVmdacEhQaWRwVWU40gHKAUFVX3lxTE11ZFBtc0QxalBPdExGLXNaWFBjUGQxRzdWTURhMDM4VGRsaWlzUW5zaHdfZzhFdW9HeWY4cnZoNzB3Z1ZfS1NZLTh4M3UyQ3NQWGR3Y3hqamFORHJReGhVWl9vVDhnZ09BN3ZYZmJKeXhPeEZFSTQ2S1NoSkdsdWVfc3YyLWMtWWdVcjVBVFQ3anZaUkdPTmdvQVg5N256NjdTOU8tVkg4YjRzeGtXQTBCTkNTM2dyUlRkQmpTUjlDektyWmk5VFJUZVE?oc=5\">Is Quantum Encryption Push Altering The Investment Case For JPMorgan Chase (JPM)?</a> - The article discusses JPMorgan's focus on quantum encryption, which may indicate a push for advanced technology solutions that could align with Port.io's offerings.</li></ul>",
-    "insight_html": "<p>JPMorgan's exploration of quantum encryption suggests a commitment to innovative technology, which may increase their interest in platforms that enhance engineering productivity and internal tooling. This could create an opportunity for Port.io to position itself as a partner in their digital transformation initiatives.</p><p>Engaging with key stakeholders such as the VP of Engineering or Head of Platform could be critical in aligning Port's capabilities with JPMorgan's strategic goals.</p>",
-    "priority_score": 75,
-    "urgency": "medium",
-    "signal_type": "ai_initiative",
-    "why_now": "JPMorgan's focus on cutting-edge technologies like quantum encryption indicates a potential shift towards modernizing their engineering processes, making now an opportune time for Port.io to engage them with relevant solutions.",
-    "recommended_action": "Reach out to the VP of Engineering to discuss how Port.io can support their quantum encryption initiatives and enhance their internal developer portal.",
-    "talking_point": "With JPMorgan's recent interest in quantum encryption, Port.io can help streamline their development processes and improve engineering productivity."
+    "signal_type": "buying_trigger",
+    "why_now": "Scotiabank's potential undervaluation may lead them to prioritize investments in technology that can improve efficiency and productivity, making now a critical time for Port.io's solution.",
+    "recommended_action": "Reach out to the VP Engineering to discuss how Port.io can help optimize their development processes and drive efficiencies.",
+    "talking_point": "Given Scotiabank's recent funding news, now is a great time to explore how Port.io can enhance your engineering productivity and streamline your development lifecycle."
   }
 ]
